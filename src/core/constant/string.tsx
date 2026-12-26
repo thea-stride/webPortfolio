@@ -23,7 +23,7 @@ export const experienceString = {
         {
             title: "Software Engineer | Data Analyst | Traffic Modeler",
             subtitle: "STRIDE Consulting, Inc. | VINTATECH",
-            date: "Mar 2019 - Oct 2026",
+            date: "Mar 2019 - Present",
             location: "Quezon City",
             description: "Develop, design, and maintain mobile, web, and desktop application with focus of user experience. Develop and integrate RESTful APIs to support application functionality and system interoperability. Design, optimizem and maintain databases to ensure data integrity, security, and scalability.\nCreate technical drawings, designs, and models, and develop computer-based traffic simulations to represent real-world traffic flow scenarios. Collect, process, and analyze survey data to support transportation planning and decision-making.",
             tags: ["Mobile App", "Desktop App", "Web App", "Data Analyst", "Traffic Modeler"]
